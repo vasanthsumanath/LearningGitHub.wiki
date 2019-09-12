@@ -1,5 +1,11 @@
 # Managing Branches
 
+## Comparing Branches
+
+>> git diff <branch name1> <branch name2>
+
+_e.g) git diff master remotes/origin/master_
+
 ## Deleting Branches
 
 ### Deleting Local Branch
