@@ -10,4 +10,4 @@ Below command to delete the Branches from local remote branch that are deleted f
 
 More details in the below URL:
 
-here(https://www.zyxware.com/articles/3541/solved-git-branches-deleted-from-remote-still-appearing-in-local-repositories)
+[here](https://www.zyxware.com/articles/3541/solved-git-branches-deleted-from-remote-still-appearing-in-local-repositories)
