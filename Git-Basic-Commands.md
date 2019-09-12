@@ -8,6 +8,16 @@ The -d option stands for --delete, this would delete the local branch, only if y
 
 >> git branch -D <branch_name>
 
+### Deleting remote GIT branch
+
+>> git push <remote_name> --delete <branch_name>
+
+or
+
+>> git push <remote_name> :<branch_name>
+
+_**Note: The above option can also be used to delete a tag.**_
+
 The -D option stands for --delete --force, this deletes the branch regardless of its push and merge status, **_so pay caution_**.
 
 ### Command to Delete the remote branches from Local that are deleted from the Remote Repository
