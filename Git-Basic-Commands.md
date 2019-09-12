@@ -1,8 +1,25 @@
 # Managing Branches
+## Creating Branches
+
+>> git branch **<New_Branch_Name>** 
+
+This will create a new branch from the current check out branch by name <New Branch Name>.
+
+>> git branch **<New_Branch_Name>** **<Branch_1>**
+
+This will create a new branch from the Branch_1 by name <New_Branch_Name>.
+
+>> git checkout -b **<New_Branch_Name>** 
+
+This will create a new branch from the current check out branch by name <New_Branch_Name> and will make the new branch as the working branch.
+
+>> git checkout -b **<New_Branch_Name>** **<Branch_1>**
+
+This will create a new branch from the Branch_1 by name <New_Branch_Name> and will make the new branch as the working branch.
 
 ## Comparing Branches
 
->> git diff <branch name1> <branch name2>
+>> git diff **<Branch_1>** **<Branch_2>** 
 
 _e.g) git diff master remotes/origin/master_
 
