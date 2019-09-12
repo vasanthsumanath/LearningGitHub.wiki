@@ -1,3 +1,5 @@
+# Managing Branches
+
 ## Deleting Branches
 
 ### Deleting Local Branch
