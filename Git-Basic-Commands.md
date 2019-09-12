@@ -8,6 +8,5 @@ Below command to delete the Branches from local remote branch that are deleted f
 
 **_>>git remote prune origin_**
 
-More details in the below URL:
-
-[here](https://www.zyxware.com/articles/3541/solved-git-branches-deleted-from-remote-still-appearing-in-local-repositories)
+More details in the URL:
+[Click here](https://www.zyxware.com/articles/3541/solved-git-branches-deleted-from-remote-still-appearing-in-local-repositories)
